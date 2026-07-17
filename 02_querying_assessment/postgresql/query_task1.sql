@@ -18,3 +18,17 @@
 --
 -- Your thinking:
 --
+-- We need a list of all our side menu items and their prices so we can tell the designer to create the new menu board.
+-- First, we have to find all the menu items that we have.
+
+SELECT * 
+FROM menuitems;
+
+-- This will allow us to see the details of our menu.
+-- We need to filter by the 'Side' category to find all side menu items and showing only their names and prices.
+
+SELECT name, price
+FROM menuitems
+WHERE category = 'Side'
+
+-- Now we have the side menu details to send to the designer to create the new menu board.

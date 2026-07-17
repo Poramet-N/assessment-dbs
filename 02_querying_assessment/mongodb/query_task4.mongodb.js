@@ -46,3 +46,5 @@ db.orders.aggregate([
     }
 
 ]);
+
+// We now have the total revenue to record in the system for the company's bookkeeping.

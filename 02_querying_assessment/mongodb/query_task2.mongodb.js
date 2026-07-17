@@ -55,7 +55,7 @@ db.staff.aggregate ([
         "Jane_orders.total_price": 1,
         }
     }
-
-// Now we have the report showing the date, time, and total value of the required orders.
-
+    
 ]);
+
+// Now we have the report showing the date, time, and total value of the required orders and can use in the meeting with Jane Doe.

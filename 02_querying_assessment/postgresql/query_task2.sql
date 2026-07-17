@@ -18,3 +18,17 @@
 --
 -- Your thinking:
 --
+-- We need to send all the cooks' contact details to the manager so he can notify the staff about the new schedule.
+-- First, we have to find all the staff details.
+
+SELECT * 
+FROM staff;
+
+-- This will allow us to see the details of our staff.
+-- We need to filter by the 'Cook' role to find all cooking staff and display their full names.
+
+SELECT first_name, last_name
+FROM staff
+WHERE role = 'Cook';
+
+-- Now we have the full names of our kitchen staff to send to the manager so he can contact all of them.

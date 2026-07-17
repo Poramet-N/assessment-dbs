@@ -18,3 +18,20 @@
 --
 -- Your thinking:
 --
+-- We have to find all the ingredients that we order from Freshest Farm Produce so we can check them and order from an alternative supplier.
+-- First, we have to find a list of all our suppliers.
+
+SELECT * FROM suppliers;
+
+-- Check the ingredients that we order from them.
+
+SELECT * FROM ingredients;
+
+-- Find out what we order from 'Freshest Farm Produce'
+
+SELECT ingredients.name
+FROM ingredients
+JOIN suppliers ON ingredients.supplier_id = suppliers.supplier_id
+WHERE suppliers.name = 'Freshest Farm Produce';
+
+-- Now that we know the ingredients we order from Freshest Farm Produce, we can find an alternative supplier for them.

@@ -29,4 +29,4 @@ db.ingredients.find({stock_level: {$gte: 100}}).count();
 
 db.ingredients.find({stock_level: {$gte: 100}});
 
-// We now have the list of ingredients with a stock level of 100 or more.
+// We now have the list of ingredients with a stock level of 100 or more, which we can use to make ordering decisions this week.
