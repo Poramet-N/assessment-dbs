@@ -19,3 +19,30 @@
 //
 // Your thinking:
 //
+// We need to see the total revenue for our food truck at the end of the trading period.
+// First, we need to check all the orders we have received to calculate the total revenue.
+
+use("chrome-burger-db");
+
+db.orders.aggregate([
+    { $match: {}},
+
+// We now have all the order data.
+// Calculate the total revenue.
+
+    { $group: {
+        _id: null,
+        total_revenue: { $sum: "$total_price"}
+        } 
+    },
+
+// Show only the total revenue for this trading period.
+
+    { $project: {
+        _id: 0,
+        total_revenue: 1
+    }
+
+    }
+
+]);

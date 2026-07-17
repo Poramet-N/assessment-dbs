@@ -18,3 +18,15 @@
 //
 // Your thinking:
 //
+// We need to check our ingredient stock before we order supplies for the week.
+// First, we need to check our ingredient stock to see which items have a stock level of 100 or more, so we don't need to order them this week.
+
+use("chrome-burger-db");
+
+db.ingredients.find({stock_level: {$gte: 100}}).count();
+
+// Now we can see how many ingredients in our stock have a level of 100 or more.
+
+db.ingredients.find({stock_level: {$gte: 100}});
+
+// We now have the list of ingredients with a stock level of 100 or more.
